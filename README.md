@@ -18,7 +18,7 @@ This was trained on Kaggle (free T4) using 4-bit QLoRA so the setup can also fit
 |---|---|---|
 | Base `whisper-small` (untuned) | 301.98% | Fell back to translating Malayalam audio into English |
 | After 2 epochs (1st eval) | 127.48% | Switched to Malayalam script, but got stuck in repetition loops |
-| + `no_repeat_ngram_size=3`, `repetition_penalty=1.1` | 335.93% | Broke Malayalam text into random bytes/languages (``) |
+| + `no_repeat_ngram_size=3`, `repetition_penalty=1.1` | 335.93% | Broke Malayalam text into random bytes/languages |
 | Clean greedy decode (no penalty hacks) | 109.27% | Readable phonetic Malayalam |
 
 ## Sample output (after tuning)
